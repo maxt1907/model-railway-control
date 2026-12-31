@@ -1,0 +1,39 @@
+# Fire station door control
+
+Opens and closes three fire station doors slowly, using micro servos and a push-button control panel.
+
+## Parts
+
+- Arduino Leonardo (Uno or Nano should also work)
+- 3x SG90 or SG92R micro servo
+- Control panel with 6 push buttons
+- 5 V / 3 A power supply for the servos
+- 470-1000 uF capacitor across the servo supply
+
+## Wiring
+
+| Door | Open button | Close button | Servo signal |
+|---|---|---|---|
+| 1 | 2 | 3 | 9 |
+| 2 | 4 | 5 | 10 |
+| 3 | 6 | 7 | 11 |
+
+- Connect the common contact of the control panel to Arduino GND.
+- Power the servos from the external 5 V supply.
+- Connect the supply GND to Arduino GND.
+- Power the Arduino via USB. Do not connect the supply's +5 V to it.
+
+**Warning:** Never connect the control panel to a model railway transformer while it is wired to the Arduino.
+
+## Setup
+
+1. Open `fire_station_door_control.ino` in the Arduino IDE, select your board and upload.
+2. Test the servos without the doors attached.
+3. Adjust `usClosed` and `usOpen` in `config.h` in small steps.
+4. Change `STEP_US` to set the speed.
+
+## Usage
+
+Press a button briefly to open or close a door. Pressing the opposite button reverses it immediately.
+
+On power-up, the servos jump to the closed position. Close the doors before switching off.

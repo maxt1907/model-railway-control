@@ -6,7 +6,7 @@ Arduino projects for model railways.
 
 | Folder | Description |
 |---|---|
-| [fire_station_door_control](fire_station_door_control/) | Slow-moving fire station doors with servos |
+| [fire_station_gate_control](fire_station_gate_control/) | Slow-moving fire station gates with servos |
 
 ## License
 

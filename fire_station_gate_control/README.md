@@ -1,6 +1,6 @@
-# Fire station door control
+# Fire station gate control
 
-Opens and closes three fire station doors slowly, using micro servos and a push-button control panel.
+Opens and closes three fire station gates slowly, using micro servos and a push-button control panel.
 
 ## Parts
 
@@ -12,7 +12,7 @@ Opens and closes three fire station doors slowly, using micro servos and a push-
 
 ## Wiring
 
-| Door | Open button | Close button | Servo signal |
+| Gate | Open button | Close button | Servo signal |
 |---|---|---|---|
 | 1 | 2 | 3 | 9 |
 | 2 | 4 | 5 | 10 |
@@ -27,13 +27,13 @@ Opens and closes three fire station doors slowly, using micro servos and a push-
 
 ## Setup
 
-1. Open `fire_station_door_control.ino` in the Arduino IDE, select your board and upload.
-2. Test the servos without the doors attached.
+1. Open `fire_station_gate_control.ino` in the Arduino IDE, select your board and upload.
+2. Test the servos without the gates attached.
 3. Adjust `usClosed` and `usOpen` in `config.h` in small steps.
 4. Change `STEP_US` to set the speed.
 
 ## Usage
 
-Press a button briefly to open or close a door. Pressing the opposite button reverses it immediately.
+Press a button briefly to open or close a gate. Pressing the opposite button reverses it immediately.
 
-On power-up, the servos jump to the closed position. Close the doors before switching off.
+On power-up, the servos jump to the closed position. Close the gates before switching off.

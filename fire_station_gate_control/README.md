@@ -12,6 +12,8 @@ Opens and closes three fire station gates slowly, using micro servos and a push-
 
 ## Wiring
 
+![Wiring diagram](images/wiring.svg)
+
 | Gate | Open button | Close button | Servo signal |
 |---|---|---|---|
 | 1 | 2 | 3 | 9 |

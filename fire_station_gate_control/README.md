@@ -40,6 +40,6 @@ On power-up, the servos jump to the closed position. Close the gates before swit
 
 ## Use your own values
 
-1. Upload [servo_calibration](../servo_calibration/) and find the end positions of each gate.
+1. Upload [servo_calibration](servo_calibration/) and find the end positions of each gate.
 2. Copy `config.h` to `config_local.h` and enter your values there. It overrides `config.h` and is ignored by git.
 3. Upload `fire_station_gate_control.ino`.

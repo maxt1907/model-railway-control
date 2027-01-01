@@ -45,3 +45,11 @@ On power-up, the servos jump to the closed position. Close the gates before swit
 1. Upload [servo_calibration](servo_calibration/) and find the end positions of each gate.
 2. Copy `config.h` to `config_local.h` and enter your values there. It overrides `config.h` and is ignored by git.
 3. Upload `fire_station_gate_control.ino`.
+
+## Building
+
+Built into the Faller 144040 fire station garage (H0, 1:87, three bays).
+
+![Servos and levers inside the building](images/interior.jpg)
+
+Each door is moved by a lever on its own servo. The servo mounts, levers and door arms are 3D printed. The print files are not included yet.

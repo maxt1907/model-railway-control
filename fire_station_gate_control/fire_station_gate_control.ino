@@ -1,5 +1,9 @@
 #include <Servo.h>
-#include "config.h"
+#if __has_include("config_local.h")
+#include "config_local.h"  // own values, not in git
+#else
+#include "config.h"  // defaults
+#endif
 
 struct Gate {
   byte pinOpen, pinClose, pinServo;

@@ -30,7 +30,7 @@ Opens and closes three fire station gates slowly, using micro servos and a push-
 1. Open `fire_station_gate_control.ino` in the Arduino IDE, select your board and upload.
 2. Test the servos without the gates attached.
 3. Adjust `usClosed` and `usOpen` in `config.h` in small steps.
-4. Change `STEP_US` to set the speed.
+4. Change `stepUs` to set the speed.
 
 ## Usage
 

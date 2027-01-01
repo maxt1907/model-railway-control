@@ -1,4 +1,5 @@
 #include <Servo.h>
+
 #if __has_include("config_local.h")
 #include "config_local.h"  // own values, not in git
 #else
@@ -8,6 +9,7 @@
 struct Gate {
   byte pinOpen, pinClose, pinServo;
   int usClosed, usOpen;  // end positions in microseconds
+  int stepUs;            // speed, smaller = slower
   int pos, target;
   Servo servo;
 };
@@ -37,8 +39,8 @@ void loop() {
   if (millis() - lastUpdate >= INTERVAL_MS) {
     lastUpdate = millis();
     for (Gate &g : gates) {
-      if (g.pos < g.target) g.pos = min(g.pos + STEP_US, g.target);
-      else if (g.pos > g.target) g.pos = max(g.pos - STEP_US, g.target);
+      if (g.pos < g.target) g.pos = min(g.pos + g.stepUs, g.target);
+      else if (g.pos > g.target) g.pos = max(g.pos - g.stepUs, g.target);
       g.servo.writeMicroseconds(g.pos);
     }
   }
